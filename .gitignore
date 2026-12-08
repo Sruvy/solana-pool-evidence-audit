@@ -1,0 +1,11 @@
+.*
+!/.env.example
+!/.gitignore
+dist/
+node_modules/
+screenshots-private/
+*.key
+*.jsonl
+*.sqlite*
+*.log
+*.zip

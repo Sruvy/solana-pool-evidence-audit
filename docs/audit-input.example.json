@@ -1,0 +1,9 @@
+{
+  "base": "REPLACE_WITH_EXACT_BASE_MINT",
+  "quote": "REPLACE_WITH_EXACT_QUOTE_MINT",
+  "window": {"start": "REPLACE_WITH_WINDOW_START_UTC", "end": "REPLACE_WITH_WINDOW_END_UTC"},
+  "pools": [
+    {"address": "REPLACE_WITH_EXACT_POOL_A", "dex": "REPLACE_WITH_PROVIDER_DEX_ID_A"},
+    {"address": "REPLACE_WITH_EXACT_POOL_B", "dex": "REPLACE_WITH_PROVIDER_DEX_ID_B"}
+  ]
+}
