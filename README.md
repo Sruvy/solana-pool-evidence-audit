@@ -48,4 +48,4 @@ The competition entry is this standalone evidence audit, separate from LEROVA's 
 
 The generic, deny-by-default handler and signed policy parser are supplied for source review. They contain no real evidence or active release policy. `node preview.mjs` cannot serve the real exhibit. Read [the operating contract](docs/RELEASE-BOUNDARY.md) before considering a different origin. The default response for each protected URL is HTTP 410.
 
-This local source candidate grants no right to redistribute third-party data or LEROVA brand materials. No repository has been published.
+This repository grants no right to redistribute third-party data or LEROVA brand materials.
